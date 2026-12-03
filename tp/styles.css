@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+/* font from sona pona wiki */
+@font-face {
+    font-family: "Nishiki-teki-lili";
+    src: url("https://static.wikitide.net/sonaponawiki/4/46/Nishiki-teki-lili.woff");
+}
+html {
+    background-color: #99c0cf;
+    font-family: Figtree, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+h2 {
+    margin-bottom: 0.2em;
+}
+h1 {
+    margin-bottom: 0.3em;
+}
+.sp {
+    font-family: Nishiki-teki-lili, sans-serif;
+}
+p.sp {
+    font-size: 1.5em;
+}
+h1.sp {
+    font-size: 2.25em;
+}
+body {
+    background-color: #d9f4ff;
+    overflow-wrap: break-word;
+    margin: 1em 3em;
+    padding: 0.1em 1em;
+}
+.info {
+    font-style: italic;
+    font-size: 0.75em;
+}
